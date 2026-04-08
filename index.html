@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrystalResume AI | Resume Analyzer & Job Matcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://unpkg.com/mammoth@1.5.1/mammoth.browser.min.js"></script>
+  <svg style="display: none;">
+    <defs>
+      <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#7d5cff;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+  </svg>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="background-layers">
+      <div class="glow orb orb-1"></div>
+      <div class="glow orb orb-2"></div>
+      <div class="glow orb orb-3"></div>
+      <div class="crystal crystal-1"></div>
+      <div class="crystal crystal-2"></div>
+      <div class="crystal crystal-3"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">CRY</span>
+        <div>
+          <p class="brand-title">CrystalResume AI</p>
+          <p class="brand-subtitle">Smart resume insights + job matching</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#analyzer">Analyzer</a>
+        <a href="#matcher">Matcher</a>
+      </nav>
+      <a class="cta-button" href="#analyzer">Try It</a>
+    </header>
+
+    <main>
+      <section class="hero panel" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI-powered career intelligence</p>
+          <h1>Analyze resumes, match jobs, and shine with confidence.</h1>
+          <p class="hero-text">CrystalResume AI transforms resumes into impact, recommends high-fit roles, and elevates hiring chances with intelligent feedback.</p>
+          <div class="hero-actions">
+            <a href="#analyzer" class="button primary">Analyze My Resume</a>
+            <a href="#matcher" class="button secondary">Find My Best Jobs</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="hero-highlight-card">
+              <strong>4.8/5</strong>
+              <span>Average recruiter rating</span>
+            </div>
+            <div class="hero-highlight-card">
+              <strong>600+</strong>
+              <span>Roles matched monthly</span>
+            </div>
+            <div class="hero-highlight-card">
+              <strong>92%</strong>
+              <span>Resume clarity boost</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-visual-badge">Live AI preview</div>
+          <div class="card glass-card">
+            <div class="pulse-ring"></div>
+            <div class="status-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="skill-stack">
+              <span>Resume Score</span>
+              <strong>92%</strong>
+            </div>
+            <div class="metrics-row">
+              <div><span>Readability</span><strong>Excellent</strong></div>
+              <div><span>ATS Match</span><strong>Top 10%</strong></div>
+            </div>
+            <div class="progress-group">
+              <label>Experience</label>
+              <div class="progress-bar"><span style="width:86%"></span></div>
+            </div>
+            <div class="progress-group">
+              <label>Keywords</label>
+              <div class="progress-bar"><span style="width:78%"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-grid panel" id="features">
+        <div class="feature-card highlight">
+          <h2>Why CrystalResume?</h2>
+          <p>Elegant dashboards, real-time AI guidance, and a polished experience that feels premium and effortless.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Resume Insight</h3>
+          <p>Extract strengths, spot gaps, and improve clarity with AI-powered suggestions.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Job Matching</h3>
+          <p>Get role recommendations based on your skills, career focus, and target companies.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Crystal Design</h3>
+          <p>Modern glassmorphism, subtle motion, and a premium visual system for trust and calm.</p>
+        </div>
+      </section>
+
+      <section class="workflow-panel panel" id="workflow">
+        <div class="section-header">
+          <p class="eyebrow">Smart workflow</p>
+          <h2>From resume upload to role match, every step is crafted for speed.</h2>
+        </div>
+        <div class="workflow-grid">
+          <div class="workflow-step">
+            <span class="step-number">1</span>
+            <h3>Upload Resume</h3>
+            <p>Securely submit your resume or paste text for immediate analysis.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="step-number">2</span>
+            <h3>AI Evaluation</h3>
+            <p>Assess keywords, clarity, achievements, and job-market fit.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="step-number">3</span>
+            <h3>Job Matching</h3>
+            <p>Discover roles that align with your profile and career goals.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="step-number">4</span>
+            <h3>Apply Smarter</h3>
+            <p>Get target-ready advice so every application feels tailored.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="analyzer-panel panel" id="analyzer">
+        <div class="section-header">
+          <p class="eyebrow">Resume Analyzer</p>
+          <h2>Upload or paste your resume to see instant recommendations.</h2>
+        </div>
+        <div class="split-layout">
+          <form class="glass-panel form-panel" id="resume-form">
+            <div class="form-header">
+              <h3>Upload Your Resume</h3>
+              <span class="help-icon" title="Supported formats: PDF, DOCX, TXT">?</span>
+            </div>
+            <label>Choose file or paste text</label>
+            <input type="file" id="resume-file" accept=".pdf,.docx,.txt" />
+            <div class="file-info">Drag & drop or click to upload</div>
+            <div class="divider-or">OR</div>
+            <label>Paste your resume text</label>
+            <textarea id="resume-input" rows="8" placeholder="Paste your resume here... Keywords help with job matching!"></textarea>
+            <label>Select your job focus</label>
+            <select id="job-type">
+              <option>Software Engineering</option>
+              <option>Product Management</option>
+              <option>Data Science</option>
+              <option>Design & UX</option>
+              <option>Marketing</option>
+            </select>
+            <button type="submit" class="button primary full-width">Analyze Resume</button>
+            <div class="form-tip">💡 Tip: Add relevant keywords to increase job match%</div>
+          </form>
+          <div class="glass-panel result-panel" id="resume-result">
+            <div class="result-header"><span>Analytics</span><strong>Your Resume Insights</strong></div>
+            <div class="score-cards">
+              <div class="score-card">
+                <div class="score-label">ATS Match</div>
+                <div class="circular-progress">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                    <circle cx="50" cy="50" r="45" class="progress-fill" id="ats-circle"></circle>
+                  </svg>
+                  <span id="ats-score" class="progress-text">—</span>
+                </div>
+              </div>
+              <div class="score-card">
+                <div class="score-label">Clarity</div>
+                <div class="circular-progress">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                    <circle cx="50" cy="50" r="45" class="progress-fill" id="clarity-circle"></circle>
+                  </svg>
+                  <span id="clarity-score" class="progress-text">—</span>
+                </div>
+              </div>
+              <div class="score-card">
+                <div class="score-label">Impact</div>
+                <div class="circular-progress">
+                  <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" class="progress-bg"></circle>
+                    <circle cx="50" cy="50" r="45" class="progress-fill" id="impact-circle"></circle>
+                  </svg>
+                  <span id="impact-score" class="progress-text">—</span>
+                </div>
+              </div>
+            </div>
+            <div class="recommendations-section" id="recommendations-section" style="display:none;">
+              <strong style="display:block; margin-bottom:1rem; color: var(--text);">📋 Recommendations</strong>
+              <div id="recommendations-list" style="display: flex; flex-direction: column; gap: 0.8rem;">
+                <!-- Recommendations will be populated by JavaScript -->
+              </div>
+            </div>
+            <div class="tip-block">
+              <p><strong>🎯 Next Steps:</strong> Format your resume with clear sections, use industry-specific keywords, and highlight quantifiable achievements!</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="matcher-panel panel" id="matcher">
+        <div class="section-header">
+          <p class="eyebrow">Job Matcher</p>
+          <h2>Find the best full-time jobs and internships across India that fit your profile.</h2>
+        </div>
+        <div class="matcher-summary">
+          <span>Nationwide job recommendations in India</span>
+          <strong id="matcher-count">6 roles matched</strong>
+        </div>
+        <div class="matcher-grid" id="matcher-grid">
+          <article class="match-card glass-panel" data-index="0">
+            <span class="match-badge">High Fit</span>
+            <h3>Senior Product Analyst</h3>
+            <p>Data-driven team at a fast-growing fintech startup. Relevant skills: SQL, analytics, stakeholder communication.</p>
+            <div class="match-footer"><span>Match 94%</span><a class="button ghost apply-link" href="#" target="_blank" rel="noopener">Apply Now</a></div>
+          </article>
+          <article class="match-card glass-panel">
+            <span class="match-badge accent">Target</span>
+            <h3>UX Research Lead</h3>
+            <p>Design-focused position for senior experience research professionals. Relevant skills: user testing, journey mapping.</p>
+            <div class="match-footer"><span>Match 88%</span><a class="button ghost apply-link" href="#" target="_blank" rel="noopener">Apply Now</a></div>
+          </article>
+          <article class="match-card glass-panel">
+            <span class="match-badge">Growth</span>
+            <h3>AI Product Manager</h3>
+            <p>Strategic leadership role blending product vision with machine learning problem solving.</p>
+            <div class="match-footer"><span>Match 82%</span><a class="button ghost apply-link" href="#" target="_blank" rel="noopener">Apply Now</a></div>
+          </article>
+          <article class="match-card glass-panel">
+            <span class="match-badge">Internship</span>
+            <h3>Software Engineering Intern</h3>
+            <p>Paid internship focused on building product features, debugging, and collaborating with senior engineers.</p>
+            <div class="match-footer"><span>Match 84%</span><a class="button ghost apply-link" href="#" target="_blank" rel="noopener">Apply Now</a></div>
+          </article>
+          <article class="match-card glass-panel">
+            <span class="match-badge">Useful</span>
+            <h3>Junior Cloud Developer</h3>
+            <p>Entry-level role supporting cloud services, deployment automation, and platform reliability.</p>
+            <div class="match-footer"><span>Match 80%</span><a class="button ghost apply-link" href="#" target="_blank" rel="noopener">Apply Now</a></div>
+          </article>
+          <article class="match-card glass-panel">
+            <span class="match-badge">Internship</span>
+            <h3>Data Science Intern</h3>
+            <p>Hands-on internship in analytics and model building for recruiting and career matching datasets.</p>
+            <div class="match-footer"><span>Match 83%</span><a class="button ghost apply-link" href="#" target="_blank" rel="noopener">Apply Now</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="visuals-panel panel">
+        <div class="glass-panel testimonial-card">
+          <p>“CrystalResume made my application process feel refined and polished — the suggestions were clear and the jobs recommended matched exactly what I wanted.”</p>
+          <div class="author">
+            <strong>Amelia Reed</strong>
+            <span>Product Designer</span>
+          </div>
+        </div>
+        <div class="achievement-grid">
+          <div class="stat-card glass-panel">
+            <h3>4.9/5</h3>
+            <p>User satisfaction</p>
+          </div>
+          <div class="stat-card glass-panel">
+            <h3>12s</h3>
+            <p>Average feedback delivery</p>
+          </div>
+          <div class="stat-card glass-panel">
+            <h3>+89%</h3>
+            <p>Match confidence gain</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>CrystalResume AI · Resume analyzer and job matcher made for modern career growth.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
